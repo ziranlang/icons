@@ -1,0 +1,101 @@
+{
+  "assets": {
+    "files": {
+      "assets/ui.json": "1b994cd7ec8b4cc7751b6c3fa51caaac947525db40d592ff611b5c3e8f426084",
+      "assets/ui.webp": "6752a37a021444fbc574bf9b71126cf754fd565e7974dbefc1df8cb132a8fa3c",
+      "licenses/mingcute.txt": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    }
+  },
+  "bundle": {
+    "file": "bundle.tar",
+    "sha256": "3cb82e8696d74acee2cb5696a288bfd74b1916100f8c30f0989b1e778430e3f2"
+  },
+  "commit": "38ec84976828c4be08ce648063503227432ced65",
+  "dependencies": {},
+  "dirty": false,
+  "entries": {
+    "catalog": {
+      "api": {
+        "entry": -1,
+        "functions": 3,
+        "modules": [
+          {
+            "exports": [
+              {
+                "name": "iconNamed",
+                "type": "(arg0: string) => { \"height\": number; \"width\": number; \"y\": number; \"x\": number; \"image\": { \"mime\": string; \"__ziranResource\": number; }; \"name\": string; \"id\": number; } | void"
+              },
+              {
+                "name": "icon",
+                "type": "(arg0: number) => { \"height\": number; \"width\": number; \"y\": number; \"x\": number; \"image\": { \"mime\": string; \"__ziranResource\": number; }; \"name\": string; \"id\": number; } | void"
+              },
+              {
+                "name": "icons",
+                "type": "Array<{ \"height\": number; \"width\": number; \"y\": number; \"x\": number; \"image\": { \"mime\": string; \"__ziranResource\": number; }; \"name\": string; \"id\": number; }>"
+              }
+            ],
+            "id": "catalog.ts"
+          }
+        ],
+        "services": [],
+        "view": -1
+      },
+      "file": "catalog.zx",
+      "interface": "catalog.zx.d.ts",
+      "interface_sha256": "0a4cfd7b237eeb3c7ea55d3ca08a0dc02afc2b40a801370370a13b199e676887",
+      "kind": "library",
+      "sha256": "e8d884a3ed8ed6eaa2e95df27a956cb58fbcef2f20dcfdfaf5c3622ae8d5265d",
+      "source": "catalog.ts"
+    },
+    "icon": {
+      "api": {
+        "entry": -1,
+        "functions": 15,
+        "modules": [
+          {
+            "exports": [
+              {
+                "name": "iconNamed",
+                "type": "(arg0: string) => { \"height\": number; \"width\": number; \"y\": number; \"x\": number; \"image\": { \"mime\": string; \"__ziranResource\": number; }; \"name\": string; \"id\": number; } | void"
+              },
+              {
+                "name": "icon",
+                "type": "(arg0: number) => { \"height\": number; \"width\": number; \"y\": number; \"x\": number; \"image\": { \"mime\": string; \"__ziranResource\": number; }; \"name\": string; \"id\": number; } | void"
+              },
+              {
+                "name": "icons",
+                "type": "Array<{ \"height\": number; \"width\": number; \"y\": number; \"x\": number; \"image\": { \"mime\": string; \"__ziranResource\": number; }; \"name\": string; \"id\": number; }>"
+              }
+            ],
+            "id": "catalog.ts"
+          },
+          {
+            "exports": [
+              {
+                "name": "Icon",
+                "type": "(arg0: { \"color\"?: () => string; \"label\"?: () => string; \"size\"?: number; \"id\": () => number; }) => import(\"ziran\").Element"
+              }
+            ],
+            "id": "icon.tsx"
+          }
+        ],
+        "services": [],
+        "view": -1
+      },
+      "file": "icon.zx",
+      "interface": "icon.zx.d.ts",
+      "interface_sha256": "6ea0aa1c3b2c433d6fa63af09ec344cc9d5e05939a61936cfd1836ca1cfcacf4",
+      "kind": "library",
+      "sha256": "0840cefc1731dcee79f84d48c5d67569f04b2f73595e26690631174800ea5490",
+      "source": "icon.tsx"
+    }
+  },
+  "format": 1,
+  "name": "ziran/icons",
+  "toolchain": {
+    "commit": "729d38c37d32d2508a46aa01551d04629ce0c31f",
+    "compiler_sha256": "9e5a987985393a644c3b7581817c11b4aa3708e283c6c0fe6d95170ae169230a",
+    "repository": "ziran/tao",
+    "ziran_sha256": "840363c61122ea2f83415205eb6d8d645bb4adc4c9b4e738528b6a0136156308"
+  }
+}
