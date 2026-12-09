@@ -10,7 +10,7 @@
     "file": "bundle.tar",
     "sha256": "3cb82e8696d74acee2cb5696a288bfd74b1916100f8c30f0989b1e778430e3f2"
   },
-  "commit": "1fc92e36f08a6ec135ffb6a437d19bb20684508a",
+  "commit": "6b9586c44cdefd91fde3300770d6282006d16ddb",
   "dependencies": {},
   "dirty": false,
   "entries": {
@@ -23,11 +23,11 @@
             "exports": [
               {
                 "name": "iconNamed",
-                "type": "(arg0: string) => { \"height\": number; \"width\": number; \"y\": number; \"x\": number; \"image\": { \"mime\": string; \"__ziranResource\": number; }; \"name\": string; \"id\": number; } | void"
+                "type": "(arg0: string) => { \"height\": number; \"width\": number; \"y\": number; \"x\": number; \"image\": { \"mime\": string; \"__ziranResource\": number; }; \"name\": string; \"id\": number; } | undefined"
               },
               {
                 "name": "icon",
-                "type": "(arg0: number) => { \"height\": number; \"width\": number; \"y\": number; \"x\": number; \"image\": { \"mime\": string; \"__ziranResource\": number; }; \"name\": string; \"id\": number; } | void"
+                "type": "(arg0: number) => { \"height\": number; \"width\": number; \"y\": number; \"x\": number; \"image\": { \"mime\": string; \"__ziranResource\": number; }; \"name\": string; \"id\": number; } | undefined"
               },
               {
                 "name": "icons",
@@ -42,9 +42,9 @@
       },
       "file": "catalog.zx",
       "interface": "catalog.zx.d.ts",
-      "interface_sha256": "824144bcc7cc0f64ad05ab7df15ffb1c9a2aa4c50ea21e00e04fcc9b77fbda6d",
+      "interface_sha256": "6786155ade538c5cba408d30abde7a486496fd758a470592f8eadb2b4220faee",
       "kind": "library",
-      "sha256": "e8d884a3ed8ed6eaa2e95df27a956cb58fbcef2f20dcfdfaf5c3622ae8d5265d",
+      "sha256": "b2472b53c4f1d5d75cb6e9e00251def60b4df13bc3434ec4336ec6a29f79cdfb",
       "source": "catalog.ts"
     },
     "coin": {
@@ -81,11 +81,11 @@
             "exports": [
               {
                 "name": "iconNamed",
-                "type": "(arg0: string) => { \"height\": number; \"width\": number; \"y\": number; \"x\": number; \"image\": { \"mime\": string; \"__ziranResource\": number; }; \"name\": string; \"id\": number; } | void"
+                "type": "(arg0: string) => { \"height\": number; \"width\": number; \"y\": number; \"x\": number; \"image\": { \"mime\": string; \"__ziranResource\": number; }; \"name\": string; \"id\": number; } | undefined"
               },
               {
                 "name": "icon",
-                "type": "(arg0: number) => { \"height\": number; \"width\": number; \"y\": number; \"x\": number; \"image\": { \"mime\": string; \"__ziranResource\": number; }; \"name\": string; \"id\": number; } | void"
+                "type": "(arg0: number) => { \"height\": number; \"width\": number; \"y\": number; \"x\": number; \"image\": { \"mime\": string; \"__ziranResource\": number; }; \"name\": string; \"id\": number; } | undefined"
               },
               {
                 "name": "icons",
@@ -111,15 +111,15 @@
       "interface": "icon.zx.d.ts",
       "interface_sha256": "6ea0aa1c3b2c433d6fa63af09ec344cc9d5e05939a61936cfd1836ca1cfcacf4",
       "kind": "library",
-      "sha256": "d708002005f07ae39df9aeb8f017505fa7ace069a795be142e978b365ec31d4a",
+      "sha256": "23be11dc5b708d380764ae9bb08daf5eeb5dbe6e53d3afede8e421ce5d0a08ae",
       "source": "icon.tsx"
     }
   },
   "format": 1,
   "name": "ziran/icons",
   "toolchain": {
-    "commit": "39b6b8b54309910287eb9a9ae21ae36cfbe7ecb0",
-    "compiler_sha256": "8807df313b44eb0c10745836a459ab4c3150498c7eb6cc76f0befff30ca21866",
+    "commit": "62c1729ab6dea8c62a016c5e832598587e6605b0",
+    "compiler_sha256": "c76d86d2ce6106757d34e4fcce530e9e6c609cd65d0e76f847e9b61453833516",
     "repository": "ziran/tao",
     "ziran_sha256": "840363c61122ea2f83415205eb6d8d645bb4adc4c9b4e738528b6a0136156308"
   }
