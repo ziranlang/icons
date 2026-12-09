@@ -1,8 +1,8 @@
 # Icons
 
 This is the generic UI icon module. It contains 62 interface symbols, their
-stable IDs and crop metadata, and one lossless WebP atlas. It has no dependency
-on the legacy Kryon runtime or build tools.
+stable IDs and crop metadata, one lossless WebP atlas, and a separate vector
+coin. It has no dependency on the legacy Kryon runtime or build tools.
 
 The artwork in the atlas is derived from MingCute, not newly authored Waozi
 artwork. `assets/ui.json` records each source SVG path and pins upstream revision
@@ -35,3 +35,15 @@ The module does not depend on Habits.
 Logos, programming languages, payments, platforms and tiles are excluded.
 Profile pictures belong to the separate [Entity app](../../apps/waozi/entity/README.md). UI icon
 IDs retain their original numbers; the removed categories leave intentional gaps.
+
+Import `Coin` from `coin.tsx` for a copper coin with a rounded diamond opening.
+It is derived from MingCute's filled `business/copper_coin` artwork under the
+same Apache 2.0 license. The circle and rounded opening use portable SVG arcs;
+no raster atlas entry or persisted numeric ID is added. The original source
+package revision is `ecb030de834da7947f8f2b2746efb9ac6ba2f4d2`.
+
+`Coin` accepts a pixel `size` (default 24), a CSS `className` and an optional
+accessible `label` reader. It is decorative when no label is supplied. Its fill
+uses `currentColor`, so the containing app controls its color through the same
+system theme as text. Linux and Android use the shared SVG host; web uses SVG
+DOM elements.
