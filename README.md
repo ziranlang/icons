@@ -19,7 +19,9 @@ Import `Icon` from `icon.tsx` for UI or `icons`, `icon(id)`, `iconNamed(name)`
 from `catalog.ts` for metadata. Lookups return `undefined` for unknown entries.
 ID zero means no icon; all other IDs must exist. `Icon` accepts an `id` reader,
 an optional pixel `size`, and an optional accessible `label` reader.
-An optional `color` reader tints the alpha mask; omit it to keep original colors.
+An optional `color` reader supplies an explicit hex tint. Otherwise, `Icon`
+inherits the surrounding text color, including theme, hover, focus and disabled
+colors. The atlas pixels and persisted icon IDs remain unchanged.
 
 ```tsx
 import {Icon} from "../../modules/icons/icon";

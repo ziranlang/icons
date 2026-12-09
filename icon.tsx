@@ -18,7 +18,7 @@ export function Icon(props: {
       srcHeight={icon(props.id())!.height}
       width={props.size ?? 24}
       height={props.size ?? 24}
-      imageColor={props.color ? props.color() : undefined}
+      imageColor={props.color ? props.color() : "currentColor"}
       alt={props.label ? props.label() : icon(props.id())!.name}
     />
   );
