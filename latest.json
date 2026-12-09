@@ -10,7 +10,7 @@
     "file": "bundle.tar",
     "sha256": "3cb82e8696d74acee2cb5696a288bfd74b1916100f8c30f0989b1e778430e3f2"
   },
-  "commit": "d778c3c7c6d26c0a5c7ead0edfb8ab557a412e23",
+  "commit": "1fc92e36f08a6ec135ffb6a437d19bb20684508a",
   "dependencies": {},
   "dirty": false,
   "entries": {
@@ -42,7 +42,7 @@
       },
       "file": "catalog.zx",
       "interface": "catalog.zx.d.ts",
-      "interface_sha256": "0a4cfd7b237eeb3c7ea55d3ca08a0dc02afc2b40a801370370a13b199e676887",
+      "interface_sha256": "824144bcc7cc0f64ad05ab7df15ffb1c9a2aa4c50ea21e00e04fcc9b77fbda6d",
       "kind": "library",
       "sha256": "e8d884a3ed8ed6eaa2e95df27a956cb58fbcef2f20dcfdfaf5c3622ae8d5265d",
       "source": "catalog.ts"
@@ -118,8 +118,8 @@
   "format": 1,
   "name": "ziran/icons",
   "toolchain": {
-    "commit": "f8fec3a473e1a28fd75a97db0fb7801416b8885e",
-    "compiler_sha256": "52ae45408b2c76d76cae796829e852a606cd6381c60ad86050166521f27675f0",
+    "commit": "39b6b8b54309910287eb9a9ae21ae36cfbe7ecb0",
+    "compiler_sha256": "8807df313b44eb0c10745836a459ab4c3150498c7eb6cc76f0befff30ca21866",
     "repository": "ziran/tao",
     "ziran_sha256": "840363c61122ea2f83415205eb6d8d645bb4adc4c9b4e738528b6a0136156308"
   }
