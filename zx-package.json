@@ -20,5 +20,11 @@
     "assets/ui.json",
     "assets/ui.webp",
     "licenses/mingcute.txt"
-  ]
+  ],
+  "dependencies": {
+    "ziran/ui": "3c4cff07f0ccf3d96a4dae65d3f493c1ee258f53"
+  },
+  "hosts": {
+    "native": "native.json"
+  }
 }

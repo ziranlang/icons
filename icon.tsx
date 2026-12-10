@@ -1,25 +1,21 @@
-import { icon } from "./catalog";
+import { native } from "ziran";
+import type { Element } from "ziran";
+import { icons } from "./catalog";
+import type { IconDefinition } from "./catalog";
 
-/** ID zero is IconNone in the persisted Kryon catalog. Unknown nonzero IDs
- * fail resource validation instead of displaying a different icon. */
-export function Icon(props: {
+interface IconProps {
   id: () => number;
   size?: number;
   label?: () => string;
   color?: () => string;
-}) {
-  return (
-    <img
-      when={props.id() !== 0}
-      src={icon(props.id())!.image}
-      srcX={icon(props.id())!.x}
-      srcY={icon(props.id())!.y}
-      srcWidth={icon(props.id())!.width}
-      srcHeight={icon(props.id())!.height}
-      width={props.size ?? 24}
-      height={props.size ?? 24}
-      imageColor={props.color ? props.color() : "currentColor"}
-      alt={props.label ? props.label() : icon(props.id())!.name}
-    />
-  );
+}
+
+const render = native("icons.Icon") as (
+  props: IconProps,
+  catalog: IconDefinition[]
+) => Element;
+
+/** ID zero is IconNone; unknown nonzero IDs fail resource validation. */
+export function Icon(props: IconProps): Element {
+  return render(props, icons);
 }
