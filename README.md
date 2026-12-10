@@ -28,7 +28,7 @@ import {Icon} from "../../modules/icons/icon";
 <Icon id={() => 6} size={24} label={() => "Done"}/>
 ```
 
-The compiler embeds imported PNG/WebP bytes in ZX resources. Standalone ZX
+The compiler embeds imported PNG/WebP bytes in resources. Standalone compiled
 modules retain resources when linked; native output embeds them too. No
 JavaScript image files, external asset server or runtime source tree is needed.
 Desktop, Android and browser hosts decode each sheet once and draw its crop.
@@ -40,7 +40,7 @@ IDs retain their original numbers; the removed categories leave intentional gaps
 
 Import `Coin` from `coin.tsx` for a copper coin with a rounded diamond opening.
 It is derived from MingCute's filled `business/copper_coin` artwork under the
-same Apache 2.0 license. The circle and rounded opening use portable SVG arcs;
+same Apache 2.0 license. The circle and rounded opening use SVG arcs;
 no raster atlas entry or persisted numeric ID is added. The original source
 package revision is `ecb030de834da7947f8f2b2746efb9ac6ba2f4d2`.
 
