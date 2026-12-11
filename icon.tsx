@@ -1,4 +1,4 @@
-import { native } from "ziran";
+import { zx_icons_icon } from "./icons.c";
 import type { Element } from "ziran";
 import { icons } from "./catalog";
 import type { IconDefinition } from "./catalog";
@@ -10,7 +10,7 @@ interface IconProps {
   color?: () => string;
 }
 
-const render = native("icons.Icon") as (
+const render = zx_icons_icon as (
   props: IconProps,
   catalog: IconDefinition[]
 ) => Element;

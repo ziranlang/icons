@@ -1,4 +1,4 @@
-import { native } from "ziran";
+import { zx_icons_coin } from "./icons.c";
 import type { Element } from "ziran";
 
 interface CoinProps {
@@ -7,7 +7,7 @@ interface CoinProps {
   label?: () => string;
 }
 
-const render = native("icons.Coin") as (props: CoinProps) => Element;
+const render = zx_icons_coin as (props: CoinProps) => Element;
 
 export function Coin(props: CoinProps): Element {
   return render(props);

@@ -1,9 +1,0 @@
-{
-  "register": "zx_icons_register",
-  "sources": [
-    "native.c"
-  ],
-  "dependencies": [
-    "ui"
-  ]
-}

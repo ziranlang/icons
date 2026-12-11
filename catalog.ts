@@ -1,4 +1,4 @@
-import { native } from "ziran";
+import { zx_icons_catalog, zx_icons_by_id, zx_icons_by_name } from "./icons.c";
 import type { Resource } from "ziran";
 import ui from "./assets/ui.webp";
 
@@ -12,12 +12,12 @@ export interface IconDefinition {
   height: number;
 }
 
-const catalog = native("icons.catalog") as (image: Resource) => IconDefinition[];
-const byId = native("icons.icon") as (
+const catalog = zx_icons_catalog as (image: Resource) => IconDefinition[];
+const byId = zx_icons_by_id as (
   rows: IconDefinition[],
   id: number
 ) => IconDefinition | undefined;
-const byName = native("icons.iconNamed") as (
+const byName = zx_icons_by_name as (
   rows: IconDefinition[],
   name: string
 ) => IconDefinition | undefined;
