@@ -1,4 +1,4 @@
-import { zx_icons_coin } from "./icons.c";
+import { zx_icons_coin } from "./coin.c";
 import type { Element } from "ziran";
 
 interface CoinProps {

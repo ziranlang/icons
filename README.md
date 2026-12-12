@@ -3,9 +3,9 @@
 This is the generic UI icon module. It contains 62 interface symbols, their
 stable IDs and crop metadata, one lossless WebP atlas, and a separate vector
 coin. It has no dependency on the legacy Kryon runtime or build tools.
-The catalog, lookup, reactive image attributes and coin construction compile
-from `icons.c` into portable ZX, using the shared UI value helpers. Every
-runner executes those same functions without a native or Wasm icon provider.
+The catalog, lookup and reactive image attributes compile from `icons.c` into
+portable ZX. The vector coin compiles separately from `coin.c` so a coin-only
+import needs no catalog initialization. Both use the shared UI value helpers.
 
 The artwork in the atlas is derived from MingCute, not newly authored Waozi
 artwork. `assets/ui.json` records each source SVG path and pins upstream revision
