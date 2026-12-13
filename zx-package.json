@@ -14,14 +14,19 @@
     "coin": {
       "source": "coin.tsx",
       "kind": "library"
+    },
+    "lucide-react": {
+      "source": "lucide-react.ts",
+      "kind": "library"
     }
   },
   "assets": [
     "assets/ui.json",
     "assets/ui.webp",
+    "licenses/lucide.txt",
     "licenses/mingcute.txt"
   ],
   "dependencies": {
-    "ziran/ui": "758e04f37a636daa154c8301a8a9d40ff8d380b9"
+    "ziran/ui": "059c45cce8c224f8e637dcd3572c3843fe6e837f"
   }
 }

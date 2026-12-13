@@ -52,3 +52,21 @@ accessible `label` reader. It is decorative when no label is supplied. Its fill
 uses `currentColor`, so the containing app controls its color through the same
 system theme as text. Linux and Android use the shared SVG host; web uses SVG
 DOM elements.
+
+## Lucide SVG components
+
+Map `lucide-react` to `ziran/icons/lucide-react` in the application's `[imports]`
+table. The entry exports 43 named SVG components from Lucide 0.511.0, listed
+in [the typed interface](lucide-react.ts). The [Lucide license](licenses/lucide.txt)
+applies to the vector shapes. The components use the shared UI element format
+and add no runtime dependency on React or an external asset server.
+
+```tsx
+import { Gauge } from "lucide-react";
+
+<Gauge size={18} strokeWidth={1.5} aria-label="Load" />
+```
+
+The default size is 24, the stroke follows `currentColor` and unlabelled icons
+are decorative. Use `absoluteStrokeWidth` to keep the stroke constant when the
+size changes. Pass `className`, `role`, `aria-*` and SVG attributes as props.
