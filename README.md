@@ -56,7 +56,7 @@ DOM elements.
 ## Lucide SVG components
 
 Map `lucide-react` to `ziran/icons/lucide-react` in the application's `[imports]`
-table. The entry exports 43 named SVG components from Lucide 0.511.0, listed
+table. The entry exports 44 named SVG components from Lucide 0.511.0, listed
 in [the typed interface](lucide-react.ts). The [Lucide license](licenses/lucide.txt)
 applies to the vector shapes. The components use the shared UI element format
 and add no runtime dependency on React or an external asset server.

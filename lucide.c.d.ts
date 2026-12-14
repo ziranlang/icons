@@ -28,6 +28,8 @@ export function lucide_CircleDollarSign(props: unknown): unknown;
 
 export function lucide_CircleHelp(props: unknown): unknown;
 
+export function lucide_Clock3(props: unknown): unknown;
+
 export function lucide_Cpu(props: unknown): unknown;
 
 export function lucide_Database(props: unknown): unknown;

@@ -259,6 +259,17 @@ zx_value lucide_CircleHelp(zx_value props) {
   return icon(props, zxv_string("lucide-circle-help"), shapes);
 }
 
+zx_value lucide_Clock3(zx_value props) {
+  zx_value shapes = zxv_array();
+  shape(
+      shapes, zxv_string("circle"),
+      zxv_record("cx", zxv_string("12"), "cy", zxv_string("12"), "r", zxv_string("10")),
+      zxv_string("1mglay"));
+  shape(shapes, zxv_string("polyline"),
+        zxv_record("points", zxv_string("12 6 12 12 16.5 12")), zxv_string("1aq6pp"));
+  return icon(props, zxv_string("lucide-clock3 lucide-clock-3"), shapes);
+}
+
 zx_value lucide_Cpu(zx_value props) {
   zx_value shapes = zxv_array();
   shape(shapes, zxv_string("path"), zxv_record("d", zxv_string("M12 20v2")),

@@ -15,6 +15,7 @@ import {
   lucide_ChevronRight,
   lucide_CircleDollarSign,
   lucide_CircleHelp,
+  lucide_Clock3,
   lucide_Cpu,
   lucide_Database,
   lucide_Download,
@@ -71,6 +72,7 @@ export const ChevronDown = lucide_ChevronDown as LucideIcon;
 export const ChevronRight = lucide_ChevronRight as LucideIcon;
 export const CircleDollarSign = lucide_CircleDollarSign as LucideIcon;
 export const CircleHelp = lucide_CircleHelp as LucideIcon;
+export const Clock3 = lucide_Clock3 as LucideIcon;
 export const Cpu = lucide_Cpu as LucideIcon;
 export const Database = lucide_Database as LucideIcon;
 export const Download = lucide_Download as LucideIcon;
