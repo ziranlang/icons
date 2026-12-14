@@ -1,6 +1,7 @@
 {
   "format": 1,
   "name": "ziran/icons",
+  "license": "BSD-3-Clause",
   "description": "A set of interface icons.",
   "entries": {
     "catalog": {
@@ -21,6 +22,7 @@
     }
   },
   "assets": [
+    "LICENSE",
     "assets/ui.json",
     "assets/ui.webp",
     "licenses/lucide.txt",
