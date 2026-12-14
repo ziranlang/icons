@@ -29,6 +29,6 @@
     "licenses/mingcute.txt"
   ],
   "dependencies": {
-    "ziran/ui": "059c45cce8c224f8e637dcd3572c3843fe6e837f"
+    "ziran/ui": "f9d29d16d8452897f52d36d83e7faa41400c0ad0"
   }
 }
